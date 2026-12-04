@@ -9,7 +9,7 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-12 gap-12 lg:gap-8 pb-16 border-b border-white/[0.07]">
           
           {/* Brand Column */}
-          <div className="md:col-span-6 flex flex-col justify-between">
+          <div className="md:col-span-5 flex flex-col justify-between">
             <div>
               <Link to="/" className="flex items-center gap-3 mb-5 inline-flex group">
                 <img 
@@ -36,7 +36,7 @@ const Footer = () => {
           </div>
 
           {/* Navigation Links */}
-          <div className="md:col-span-3">
+          <div className="md:col-span-2">
             <h4 className="text-xs font-mono uppercase tracking-[0.16em] text-white mb-5 font-semibold">Index</h4>
             <ul className="space-y-3 font-normal text-sm">
               <li>
@@ -56,12 +56,29 @@ const Footer = () => {
               </li>
               <li>
                 <Link to="/contact" className="text-neutral-400 hover:text-white transition-colors duration-200">
-                  Contact
+                  Contact Us
                 </Link>
               </li>
+            </ul>
+          </div>
+
+          {/* Legal Links */}
+          <div className="md:col-span-2">
+            <h4 className="text-xs font-mono uppercase tracking-[0.16em] text-white mb-5 font-semibold">Legal</h4>
+            <ul className="space-y-3 font-normal text-sm">
               <li>
                 <Link to="/privacy-policy" className="text-neutral-400 hover:text-white transition-colors duration-200">
                   Privacy Policy
+                </Link>
+              </li>
+              <li>
+                <Link to="/terms-and-conditions" className="text-neutral-400 hover:text-white transition-colors duration-200">
+                  Terms &amp; Conditions
+                </Link>
+              </li>
+              <li>
+                <Link to="/refund-policy" className="text-neutral-400 hover:text-white transition-colors duration-200">
+                  Refund Policy
                 </Link>
               </li>
             </ul>
@@ -109,12 +126,19 @@ const Footer = () => {
         {/* Bottom Bar with exact requested copyright */}
         <div className="pt-8 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 text-xs font-mono text-neutral-500">
           <p>© 2026 ADK Software Solutions. Engineered for reality.</p>
-          <div className="flex items-center gap-6">
+          <div className="flex flex-wrap items-center gap-5">
             <Link to="/privacy-policy" className="hover:text-[#ccff00] text-neutral-400 transition-colors">
               Privacy Policy
             </Link>
-            <span className="hover:text-neutral-300 transition-colors cursor-pointer hidden sm:inline">Security Audited</span>
-            <span className="hover:text-neutral-300 transition-colors cursor-pointer hidden sm:inline">Continuous Deployment</span>
+            <Link to="/terms-and-conditions" className="hover:text-[#ccff00] text-neutral-400 transition-colors">
+              Terms &amp; Conditions
+            </Link>
+            <Link to="/refund-policy" className="hover:text-[#ccff00] text-neutral-400 transition-colors">
+              Refund Policy
+            </Link>
+            <Link to="/contact" className="hover:text-[#ccff00] text-neutral-400 transition-colors">
+              Contact Us
+            </Link>
           </div>
         </div>
       </div>
