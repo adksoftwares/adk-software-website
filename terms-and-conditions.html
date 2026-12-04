@@ -2,63 +2,316 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/png" href="/logo.png?v=3" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>ADK Software Solutions</title>
-
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-THC42YJP3Q"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-
-      gtag('config', 'G-THC42YJP3Q');
-    </script>
-    
-    <!-- Open Graph / Social Media Meta Tags -->
-    <meta property="og:title" content="ADK Software Solutions" />
-    <meta property="og:description" content="We build Custom Software, Mobile Apps & Smart POS Solutions to Automate Your Business." />
-    <meta property="og:image" content="https://adksoftwares.com/og-image.jpg" />
-    <meta property="og:url" content="https://adksoftwares.com" />
-    <meta property="og:type" content="website" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:image" content="https://adksoftwares.com/og-image.jpg" />
-
-    <!-- GitHub Pages SPA Routing Script -->
-    <script type="text/javascript">
-      (function(l) {
-        if (l.search[1] === '/' ) {
-          var decoded = l.search.slice(1).split('&').map(function(s) { 
-            return s.replace(/~and~/g, '&')
-          }).join('?');
-          window.history.replaceState(null, null,
-              l.pathname.slice(0, -1) + decoded + l.hash
-          );
-        }
-      }(window.location))
-    </script>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <script type="module" crossorigin src="/assets/index-B7-eXqxm.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BZ3nTdlA.css">
+    <link rel="icon" type="image/png" href="/logo.png?v=3" />
+    <title>Terms &amp; Conditions | ADK Software Solutions</title>
+    <meta name="description" content="Terms and Conditions governing software licenses, POS systems, mobile applications, and custom engineering services provided by ADK Software Solutions." />
+    <link rel="canonical" href="https://adksoftwares.com/terms-and-conditions/" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root { color-scheme: dark; }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background-color: #070707;
+        color: #d4d4d4;
+        font-family: 'Inter', system-ui, -apple-system, sans-serif;
+        line-height: 1.7;
+        -webkit-font-smoothing: antialiased;
+      }
+      a { color: #ccff00; text-decoration: none; }
+      a:hover { text-decoration: underline; }
+      header {
+        border-bottom: 1px solid rgba(255,255,255,0.08);
+        background: rgba(7,7,7,0.92);
+        padding: 18px 24px;
+        position: sticky;
+        top: 0;
+        backdrop-filter: blur(12px);
+      }
+      .nav-inner, main, .footer-inner {
+        max-width: 960px;
+        margin: 0 auto;
+      }
+      .nav-inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        flex-wrap: wrap;
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        color: #fff;
+        font-weight: 700;
+        font-family: 'Space Grotesk', sans-serif;
+        text-decoration: none;
+      }
+      .brand:hover { text-decoration: none; }
+      .brand img { height: 32px; width: auto; }
+      .brand small {
+        display: block;
+        font-size: 9px;
+        letter-spacing: 0.2em;
+        color: #ccff00;
+        text-transform: uppercase;
+        font-family: monospace;
+      }
+      nav { display: flex; gap: 20px; flex-wrap: wrap; font-size: 13px; }
+      nav a { color: #a3a3a3; }
+      nav a:hover { color: #fff; }
+      main { padding: 56px 24px 80px; }
+      .badge {
+        display: inline-block;
+        padding: 4px 12px;
+        border-radius: 999px;
+        background: rgba(204,255,0,0.1);
+        border: 1px solid rgba(204,255,0,0.25);
+        color: #ccff00;
+        font-size: 12px;
+        font-family: monospace;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        margin-bottom: 20px;
+      }
+      h1, h2, h3 {
+        color: #fff;
+        font-family: 'Space Grotesk', sans-serif;
+        letter-spacing: -0.02em;
+      }
+      h1 { font-size: clamp(2rem, 4vw, 3rem); margin: 0 0 16px; line-height: 1.1; }
+      h2 { font-size: 1.4rem; margin: 0 0 16px; }
+      .meta {
+        font-family: monospace;
+        font-size: 12px;
+        color: #a3a3a3;
+        margin-top: 16px;
+        padding-bottom: 32px;
+        border-bottom: 1px solid rgba(255,255,255,0.08);
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 16px;
+        margin: 36px 0 48px;
+      }
+      .card {
+        background: #111111;
+        border: 1px solid rgba(255,255,255,0.08);
+        border-radius: 14px;
+        padding: 20px;
+      }
+      .card h3 { margin: 0 0 8px; font-size: 1rem; }
+      .card p { margin: 0; font-size: 0.9rem; color: #a3a3a3; }
+      section {
+        padding-top: 36px;
+        margin-top: 36px;
+        border-top: 1px solid rgba(255,255,255,0.08);
+      }
+      .num { color: #ccff00; font-family: monospace; margin-right: 8px; }
+      ul { padding-left: 20px; }
+      li { margin-bottom: 8px; }
+      .box {
+        background: #0e0e0e;
+        border: 1px solid rgba(255,255,255,0.08);
+        border-radius: 12px;
+        padding: 20px;
+        margin-top: 12px;
+      }
+      footer {
+        background: #050505;
+        border-top: 1px solid rgba(255,255,255,0.08);
+        padding: 32px 24px;
+        font-size: 13px;
+        color: #737373;
+      }
+      .footer-inner {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 16px;
+      }
+      .footer-links { display: flex; gap: 20px; flex-wrap: wrap; }
+      .footer-links a { color: #a3a3a3; }
+      .footer-links a:hover { color: #ccff00; }
+    </style>
   </head>
   <body>
-    <div id="root"></div>
-    <noscript>
-      <footer>
-        <nav aria-label="Footer Legal Links">
-          <a href="/">Home</a> |
-          <a href="/about">About</a> |
-          <a href="/portfolio">Portfolio</a> |
-          <a href="/contact">Contact Us</a> |
-          <a href="/privacy-policy">Privacy Policy</a> |
-          <a href="/terms-and-conditions">Terms &amp; Conditions</a> |
-          <a href="/refund-policy">Refund Policy</a>
+    <header>
+      <div class="nav-inner">
+        <a class="brand" href="https://adksoftwares.com/">
+          <img src="/logo.png?v=3" alt="ADK Software Solutions Logo" />
+          <span>ADK <small>Software Solutions</small></span>
+        </a>
+        <nav aria-label="Primary">
+          <a href="https://adksoftwares.com/">Home</a>
+          <a href="https://adksoftwares.com/services">Services</a>
+          <a href="https://adksoftwares.com/products">Products</a>
+          <a href="https://adksoftwares.com/portfolio">Portfolio</a>
+          <a href="https://adksoftwares.com/about">Company</a>
+          <a href="https://adksoftwares.com/contact">Contact Us</a>
         </nav>
-      </footer>
-    </noscript>
+      </div>
+    </header>
+
+    <main>
+      <div class="badge">Legal &amp; Compliance</div>
+      <h1>Terms &amp; Conditions</h1>
+      <p>
+        These Terms and Conditions govern your access to and use of websites, Point-of-Sale (POS) platforms, mobile applications, and custom software engineering services provided by <strong style="color:#fff">ADK Software Solutions</strong>.
+      </p>
+      <div class="meta">
+        Entity: ADK Software Solutions &bull; Effective Date: December 4, 2026 &bull; Official URL: https://adksoftwares.com/terms-and-conditions/
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Clear Licensing Terms</h3>
+          <p>Straightforward license terms for our commercial software products, POS applications, and mobile apps.</p>
+        </div>
+        <div class="card">
+          <h3>Defined Delivery Scope</h3>
+          <p>Custom development projects follow agreed milestones, technical specifications, and delivery timelines.</p>
+        </div>
+        <div class="card">
+          <h3>Data &amp; IP Ownership</h3>
+          <p>You retain full ownership of your business records, transaction history, and commissioned deliverables upon settlement.</p>
+        </div>
+        <div class="card">
+          <h3>Transparent Billing</h3>
+          <p>Upfront pricing, clear trial periods, and documented billing cycles with zero hidden recurring charges.</p>
+        </div>
+      </div>
+
+      <section>
+        <h2><span class="num">01.</span>Acceptance of Terms</h2>
+        <p>
+          By accessing <strong>https://adksoftwares.com</strong>, installing or operating any software product built by ADK Software Solutions (including SmartPOS Lanka and Nila Cafe POS), or engaging us for custom software development, you agree to be bound by these Terms &amp; Conditions.
+        </p>
+        <p>
+          If you are entering into these terms on behalf of a company, retail store, or organization, you represent that you have the legal authority to bind that entity to these terms. If you do not agree, please discontinue use of our applications and services.
+        </p>
+      </section>
+
+      <section>
+        <h2><span class="num">02.</span>Products &amp; Services Covered</h2>
+        <p>ADK Software Solutions provides software products and technical services across the following areas:</p>
+        <ul>
+          <li><strong>Packaged Software Products:</strong> SmartPOS Lanka, Nila Cafe POS, and related Android, web, or desktop retail tools licensed on a subscription or per-terminal basis.</li>
+          <li><strong>Custom Software Engineering:</strong> Design, development, and deployment of bespoke web platforms, native Android applications, and business automation systems.</li>
+          <li><strong>Maintenance &amp; Technical Support:</strong> Ongoing bug fixes, version upgrades, and operational assistance under agreed service terms.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2><span class="num">03.</span>Software Licensing &amp; Intellectual Property</h2>
+        <div class="box">
+          <p><strong>Packaged Software Licenses:</strong> For commercial products such as SmartPOS Lanka, we grant you a non-exclusive, non-transferable, revocable license to use the software for your internal business operations. All underlying source code, UI architectures, and brand trademarks remain the exclusive intellectual property of ADK Software Solutions.</p>
+          <p style="margin-bottom:0"><strong>Custom Client Projects:</strong> For bespoke software commissioned under a written project agreement, intellectual property rights to custom deliverables transfer to the client upon full payment of all agreed project invoices, excluding pre-existing ADK reusable libraries, frameworks, and third-party open-source packages.</p>
+        </div>
+      </section>
+
+      <section>
+        <h2><span class="num">04.</span>Merchant &amp; User Responsibilities</h2>
+        <p>When operating our business applications and POS software, you are responsible for:</p>
+        <ul>
+          <li>Ensuring accurate entry of product prices, tax rates (such as VAT/SSCL), discounts, and store details.</li>
+          <li>Maintaining physical device security, staff PIN/password confidentiality, and regular exports or backups of local device data.</li>
+          <li>Verifying hardware compatibility (such as Bluetooth thermal printers or barcode scanners) during the trial period or with our technical team prior to deployment.</li>
+          <li>Complying with applicable local tax, invoicing, and commercial regulations in your jurisdiction.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2><span class="num">05.</span>Trials, Payments &amp; Subscriptions</h2>
+        <div class="box">
+          <p><strong>Free Trial Evaluation:</strong> Standard products such as SmartPOS Lanka may offer a 7-day free trial so you can verify functionality on your actual business workflow before purchasing a plan.</p>
+          <p><strong>Payment Terms:</strong> Fees for software licenses, subscriptions, or custom engineering milestones are communicated upfront in Sri Lankan Rupees (LKR) or US Dollars (USD) as agreed. Payments may be processed via direct bank transfer or authorized third-party payment gateways.</p>
+          <p><strong>Renewals &amp; Late Payments:</strong> Recurring subscription licenses renew at the end of each billing cycle unless cancelled beforehand. Unpaid overdue accounts or milestones may result in temporary suspension of cloud sync, license validation, or active development work.</p>
+          <p style="margin-bottom:0"><strong>Refunds &amp; Cancellations:</strong> All refunds, trial cancellations, and milestone adjustments are governed strictly by our <a href="https://adksoftwares.com/refund-policy/">Refund Policy</a>.</p>
+        </div>
+      </section>
+
+      <section>
+        <h2><span class="num">06.</span>Prohibited Uses</h2>
+        <p>You agree not to:</p>
+        <ul>
+          <li>Decompile, reverse-engineer, disassemble, or attempt to extract source code from compiled APKs or proprietary software binaries.</li>
+          <li>Bypass license validation checks, share single-terminal activation keys across unauthorized devices, or redistribute pirated builds.</li>
+          <li>Use our software platforms or custom systems for unlawful transactions, fraud, or distribution of malicious code.</li>
+          <li>Resell or white-label ADK Software Solutions products without an explicit written reseller agreement.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2><span class="num">07.</span>Updates, Availability &amp; Third-Party Services</h2>
+        <p>
+          We continuously maintain and improve our software to patch bugs and maintain compatibility with modern Android, web, and cloud standards. However, certain features may rely on third-party infrastructure (such as cloud database providers, payment processors, or OS vendors).
+        </p>
+        <p>
+          While we engineer our products for high reliability and offline resilience, ADK Software Solutions cannot guarantee uninterrupted access to third-party networks, internet connectivity, or external APIs outside our direct control.
+        </p>
+      </section>
+
+      <section>
+        <h2><span class="num">08.</span>Limitation of Liability</h2>
+        <div class="box">
+          <p>
+            To the maximum extent permitted by applicable law, ADK Software Solutions shall not be liable for any indirect, incidental, special, consequential, or punitive damages, including loss of revenue, loss of profits, or loss of data resulting from hardware failure, accidental device erasure without backups, or user misconfiguration.
+          </p>
+          <p style="margin-bottom:0">
+            Our total aggregate liability for any claim arising out of or relating to a software product or service shall not exceed the total fees actually paid by you to ADK Software Solutions for that specific product or service during the three (3) months preceding the claim.
+          </p>
+        </div>
+      </section>
+
+      <section>
+        <h2><span class="num">09.</span>Termination</h2>
+        <p>
+          You may stop using our products or cancel your subscription at any time. We reserve the right to suspend or terminate access to licensed software or cloud services if there is a material breach of these Terms (including unauthorized redistribution or payment default). Upon termination, you remain able to export your stored local data prior to uninstalling the application.
+        </p>
+      </section>
+
+      <section>
+        <h2><span class="num">10.</span>Governing Law &amp; Changes to Terms</h2>
+        <p>
+          These Terms &amp; Conditions are governed by and construed in accordance with the laws of the <strong>Democratic Socialist Republic of Sri Lanka</strong>. Any disputes arising under these terms shall be subject to the competent courts in Kandy, Sri Lanka.
+        </p>
+        <p>
+          We may revise these Terms periodically to reflect new products, legal requirements, or service updates. Revised terms take effect upon posting at <strong>https://adksoftwares.com/terms-and-conditions/</strong>.
+        </p>
+      </section>
+
+      <section>
+        <h2><span class="num">11.</span>Contact Information</h2>
+        <div class="box">
+          <p><strong>ADK Software Solutions</strong></p>
+          <p>Custom Software, Mobile Apps &amp; Smart POS Systems &bull; Kandy, Sri Lanka</p>
+          <p style="margin-bottom:0">
+            Email: <a href="mailto:contact@adksoftwares.com">contact@adksoftwares.com</a><br />
+            Phone / WhatsApp: <a href="tel:+94723440137">+94 72 344 0137</a><br />
+            Website: <a href="https://adksoftwares.com/">https://adksoftwares.com/</a>
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-inner">
+        <span>&copy; 2026 ADK Software Solutions. Engineered for reality.</span>
+        <div class="footer-links">
+          <a href="https://adksoftwares.com/">Home</a>
+          <a href="https://adksoftwares.com/privacy-policy/">Privacy Policy</a>
+          <a href="https://adksoftwares.com/terms-and-conditions/">Terms &amp; Conditions</a>
+          <a href="https://adksoftwares.com/refund-policy/">Refund Policy</a>
+          <a href="https://adksoftwares.com/contact">Contact Us</a>
+        </div>
+      </div>
+    </footer>
   </body>
 </html>
