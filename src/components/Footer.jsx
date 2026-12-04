@@ -118,6 +118,14 @@ const Footer = () => {
                   <span>contact@adksoftwares.com</span>
                 </a>
               </li>
+              <li>
+                <a 
+                  href="tel:+94723440137" 
+                  className="text-neutral-400 hover:text-white transition-colors duration-200 inline-flex items-center gap-1"
+                >
+                  <span>+94 72 344 0137</span>
+                </a>
+              </li>
             </ul>
           </div>
 
