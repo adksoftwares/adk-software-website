@@ -134,7 +134,7 @@ const Footer = () => {
         {/* Bottom Bar with exact requested copyright */}
         <div className="pt-8 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 text-xs font-mono text-neutral-500">
           <p>© 2026 ADK Software Solutions. Engineered for reality.</p>
-          <div className="flex flex-wrap items-center gap-5">
+          <div className="flex flex-wrap items-center gap-5 pr-16 lg:pr-20">
             <Link to="/privacy-policy" className="hover:text-[#ccff00] text-neutral-400 transition-colors">
               Privacy Policy
             </Link>
