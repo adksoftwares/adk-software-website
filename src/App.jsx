@@ -1,4 +1,3 @@
-import { useEffect } from 'react';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import Layout from './components/Layout';
 import Home from './pages/Home';
@@ -16,13 +15,6 @@ import TermsConditions from './pages/TermsConditions';
 import RefundPolicy from './pages/RefundPolicy';
 
 function App() {
-  useEffect(() => {
-    const staticFooter = document.getElementById('static-seo-footer');
-    if (staticFooter) {
-      staticFooter.remove();
-    }
-  }, []);
-
   return (
     <Router>
       <Layout>
