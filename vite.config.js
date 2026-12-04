@@ -14,9 +14,12 @@ const spaRoutes = [
   'process',
   'faq',
   'contact',
+  'terms',
+]
+
+const staticLegalRoutes = [
   'privacy-policy',
   'terms-and-conditions',
-  'terms',
   'refund-policy',
 ]
 
@@ -26,11 +29,19 @@ function copySpaRouteShells() {
     closeBundle() {
       const distDir = path.resolve(process.cwd(), 'dist')
       const indexHtml = path.join(distDir, 'index.html')
-      if (!fs.existsSync(indexHtml)) return
+      if (fs.existsSync(indexHtml)) {
+        const html = fs.readFileSync(indexHtml, 'utf8')
+        for (const route of spaRoutes) {
+          fs.writeFileSync(path.join(distDir, `${route}.html`), html, 'utf8')
+        }
+      }
 
-      const html = fs.readFileSync(indexHtml, 'utf8')
-      for (const route of spaRoutes) {
-        fs.writeFileSync(path.join(distDir, `${route}.html`), html, 'utf8')
+      // Mirror public/<legal>/index.html to dist/<legal>.html so both slash and non-slash URLs return 200 OK with full text
+      for (const route of staticLegalRoutes) {
+        const folderIndex = path.join(distDir, route, 'index.html')
+        if (fs.existsSync(folderIndex)) {
+          fs.copyFileSync(folderIndex, path.join(distDir, `${route}.html`))
+        }
       }
     },
   }
