@@ -12,7 +12,7 @@ export default function HeroShowcase() {
   const current = heroTabs[activeIndex];
 
   return (
-    <div className="bg-white rounded-2xl border border-slate-200 shadow-xl overflow-hidden">
+    <div className="w-full max-w-full min-w-0 bg-white rounded-2xl border border-slate-200 shadow-xl overflow-hidden">
       {/* Browser Frame Bar */}
       <div className="bg-slate-50 border-b border-slate-200 px-4 py-3 flex items-center justify-between gap-3">
         <div className="flex items-center gap-1.5 shrink-0">
@@ -34,11 +34,11 @@ export default function HeroShowcase() {
       </div>
 
       {/* Screenshot Viewport */}
-      <div className="relative bg-slate-100 aspect-[16/10] overflow-hidden">
+      <div className="relative bg-slate-50 aspect-[16/10] overflow-hidden">
         <img
           src={current.image}
           alt={current.title}
-          className="w-full h-full object-cover object-top transition-opacity duration-200"
+          className="w-full h-full object-contain object-center transition-opacity duration-200"
         />
       </div>
 

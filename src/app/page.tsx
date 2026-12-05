@@ -16,12 +16,12 @@ export default function HomePage() {
   const featured = portfolioProjects.slice(0, 6);
 
   return (
-    <div className="flex flex-col bg-white">
+    <div className="flex flex-col bg-white overflow-x-hidden">
       {/* Hero Section */}
       <section className="relative overflow-hidden bg-gradient-to-b from-slate-50 via-white to-white border-b border-slate-200">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
-          <div className="grid lg:grid-cols-12 gap-12 lg:gap-10 items-center">
-            <div className="lg:col-span-6 space-y-6">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-24">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-10 items-center">
+            <div className="lg:col-span-6 min-w-0 space-y-6">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-sky-50 border border-sky-200 text-sky-700 text-xs font-semibold">
                 <span className="w-2 h-2 rounded-full bg-sky-500" />
                 Software Engineering &amp; Product Studio · Sri Lanka
@@ -70,7 +70,7 @@ export default function HomePage() {
               </div>
             </div>
 
-            <div className="lg:col-span-6">
+            <div className="lg:col-span-6 min-w-0">
               <HeroShowcase />
             </div>
           </div>
@@ -215,8 +215,8 @@ export default function HomePage() {
       <section className="py-20 bg-white border-b border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="bg-slate-50 rounded-3xl border border-slate-200 p-8 sm:p-12 lg:p-14">
-            <div className="grid lg:grid-cols-12 gap-10 items-center">
-              <div className="lg:col-span-5 space-y-6">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+              <div className="lg:col-span-5 min-w-0 space-y-6">
                 <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-50 border border-blue-200 text-blue-700 text-xs font-semibold">
                   Flagship Product
                 </span>
@@ -263,7 +263,7 @@ export default function HomePage() {
                 </div>
               </div>
 
-              <div className="lg:col-span-7">
+              <div className="lg:col-span-7 min-w-0">
                 <div className="bg-white rounded-2xl border border-slate-200 shadow-lg overflow-hidden">
                   <div className="px-4 py-2.5 bg-slate-100 border-b border-slate-200 flex items-center justify-between text-xs text-slate-500 font-medium">
                     <span>SmartPOS Lanka — Product Walkthrough</span>
