@@ -1,35 +1,41 @@
 {
-  "name": "official-website",
+  "name": "adk-software-website",
   "private": true,
-  "version": "0.0.0",
+  "version": "2.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "lint": "oxlint",
-    "preview": "vite preview",
-    "predeploy": "npm run build",
-    "deploy": "gh-pages -d dist"
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "db:push": "npx dotenv -e .env.local -- npx drizzle-kit push",
+    "db:seed": "npx dotenv -e .env.local -- npx tsx scripts/seed.ts"
   },
   "dependencies": {
+    "@neondatabase/serverless": "^1.0.2",
+    "bcryptjs": "^2.4.3",
     "clsx": "^2.1.1",
-    "framer-motion": "^13.2.0",
+    "drizzle-orm": "^0.44.7",
     "lucide-react": "^1.45.0",
+    "next": "^16.0.0",
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
-    "react-router-dom": "^7.18.2",
-    "tailwind-merge": "^3.6.0"
+    "tailwind-merge": "^3.6.0",
+    "zod": "^3.24.2"
   },
   "devDependencies": {
-    "@tailwindcss/vite": "^4.3.3",
+    "@tailwindcss/postcss": "^4.1.18",
+    "@types/bcryptjs": "^2.4.6",
+    "@types/node": "^22.10.0",
     "@types/react": "^19.2.17",
     "@types/react-dom": "^19.2.3",
-    "@vitejs/plugin-react": "^6.0.4",
-    "autoprefixer": "^10.5.4",
-    "gh-pages": "^6.3.0",
-    "oxlint": "^1.75.0",
-    "postcss": "^8.5.26",
-    "tailwindcss": "^4.3.3",
-    "vite": "^8.2.0"
+    "dotenv-cli": "^8.0.0",
+    "drizzle-kit": "^0.31.8",
+    "eslint": "^9.20.0",
+    "eslint-config-next": "^16.0.0",
+    "tailwindcss": "^4.1.18",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
   }
 }
