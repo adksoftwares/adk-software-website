@@ -3,7 +3,7 @@ import PortfolioGrid from '@/components/PortfolioGrid';
 export const metadata = {
   title: 'Portfolio',
   description:
-    'Selected software products and client systems built by ADK Software Solutions, with real application screenshots.',
+    'Selected software products and client systems built by AK Software Solutions, with real application screenshots.',
 };
 
 export default function PortfolioPage() {
@@ -21,7 +21,7 @@ export default function PortfolioPage() {
             Real software built for real workflows.
           </h1>
           <p className="text-lg text-slate-600 leading-relaxed">
-            Explore production applications engineered by ADK Software Solutions across Point-of-Sale, clinic queues, intercity transport, marketplaces, AI education, and municipal governance.
+            Explore production applications engineered by AK Software Solutions across Point-of-Sale, clinic queues, intercity transport, marketplaces, AI education, and municipal governance.
           </p>
         </div>
 

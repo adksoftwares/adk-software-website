@@ -49,7 +49,7 @@ export default function LoginPage() {
               className="text-2xl font-bold text-slate-900"
               style={{ fontFamily: 'var(--font-display)' }}
             >
-              Sign in to ADK Portal
+              Sign in to AK Portal
             </h1>
             <p className="text-sm text-slate-500 mt-1">
               Access your invoices, software licenses, and project requests.

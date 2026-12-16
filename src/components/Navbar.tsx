@@ -38,7 +38,7 @@ export default function Navbar() {
           <Link href="/" className="flex items-center gap-3 shrink-0 group">
             <img
               src="/logo.png?v=3"
-              alt="ADK Software Solutions Logo"
+              alt="AK Software Solutions Logo"
               className="h-9 w-auto object-contain transition-transform duration-200 group-hover:scale-105"
             />
             <div className="flex flex-col">
@@ -46,7 +46,7 @@ export default function Navbar() {
                 className="font-bold text-slate-900 text-lg leading-none tracking-tight"
                 style={{ fontFamily: 'var(--font-display)' }}
               >
-                ADK
+                AK
               </span>
               <span className="text-[10px] font-semibold tracking-[0.14em] uppercase text-sky-600 mt-0.5">
                 Software Solutions

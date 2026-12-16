@@ -30,7 +30,7 @@ async function main() {
     email,
     passwordHash,
     role: 'admin',
-    companyName: 'ADK Software Solutions',
+    companyName: 'AK Software Solutions',
     phone: '+94 72 344 0137',
   });
 

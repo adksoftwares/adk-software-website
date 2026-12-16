@@ -10,7 +10,7 @@ const icons: Record<string, typeof Layers> = {
 
 export const metadata = {
   title: 'Technology Stack',
-  description: 'Modern, dependable technologies powering ADK Software Solutions applications.',
+  description: 'Modern, dependable technologies powering AK Software Solutions applications.',
 };
 
 export default function TechnologyPage() {

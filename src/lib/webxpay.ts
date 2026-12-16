@@ -59,7 +59,7 @@ export function buildWebXPayCheckoutPayload(params: {
 
   const nameParts = params.clientName.trim().split(/\s+/);
   const firstName = nameParts[0] || 'Client';
-  const lastName = nameParts.slice(1).join(' ') || 'ADK';
+  const lastName = nameParts.slice(1).join(' ') || 'AK';
 
   const customFields = Buffer.from(
     JSON.stringify({ invoiceNumber: params.invoiceNumber }),

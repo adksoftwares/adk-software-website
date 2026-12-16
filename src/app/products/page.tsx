@@ -4,7 +4,7 @@ import { portfolioProjects } from '@/data/site';
 
 export const metadata = {
   title: 'Products',
-  description: 'Ready-to-deploy software systems including ADK SmartPOS Lanka, QueueFlow Clinic OS, and LankaBus Express Booking.',
+  description: 'Ready-to-deploy software systems including AK SmartPOS Lanka, QueueFlow Clinic OS, and LankaBus Express Booking.',
 };
 
 const productHighlights = [

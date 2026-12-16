@@ -22,22 +22,22 @@ const jakarta = Plus_Jakarta_Sans({
 export const metadata: Metadata = {
   metadataBase: new URL('https://adksoftwares.com'),
   title: {
-    default: 'ADK Software Solutions | Custom Software, Mobile Apps & Smart POS Systems',
-    template: '%s | ADK Software Solutions',
+    default: 'AK Software Solutions | Custom Software, Mobile Apps & Smart POS Systems',
+    template: '%s | AK Software Solutions',
   },
   description:
-    'ADK Software Solutions designs and engineers SmartPOS retail systems, native Android applications, full-stack web platforms, and custom workflow automation from Kandy, Sri Lanka.',
+    'AK Software Solutions designs and engineers SmartPOS retail systems, native Android applications, full-stack web platforms, and custom workflow automation from Kandy, Sri Lanka.',
   icons: {
     icon: '/logo.png?v=3',
     shortcut: '/favicon-32x32.png',
     apple: '/favicon.png',
   },
   openGraph: {
-    title: 'ADK Software Solutions',
+    title: 'AK Software Solutions',
     description:
       'Custom Software, Native Mobile Apps & Smart POS Systems Built for Real-World Operations.',
     url: 'https://adksoftwares.com',
-    siteName: 'ADK Software Solutions',
+    siteName: 'AK Software Solutions',
     images: [
       {
         url: 'https://adksoftwares.com/og-image.jpg',

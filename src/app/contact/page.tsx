@@ -158,7 +158,7 @@ export default function ContactPage() {
                     Inquiry Saved Successfully
                   </h2>
                   <p className="text-slate-600 max-w-md mx-auto text-sm leading-relaxed">
-                    Thank you for contacting ADK Software Solutions. Your tracking reference code is{' '}
+                    Thank you for contacting AK Software Solutions. Your tracking reference code is{' '}
                     <span className="font-mono font-bold text-blue-700 bg-blue-50 px-2 py-0.5 rounded">
                       {submittedRef}
                     </span>

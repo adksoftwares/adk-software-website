@@ -57,7 +57,7 @@ export default function HeroShowcase() {
                   : 'bg-slate-100 text-slate-600 hover:bg-slate-200 hover:text-slate-900'
               }`}
             >
-              {item.title.replace('ADK ', '').replace(' Clinic OS', '').replace(' Express Booking', '').replace(' AI Studio', '').replace(' Marketplace', '')}
+              {item.title.replace('AK ', '').replace(' Clinic OS', '').replace(' Express Booking', '').replace(' AI Studio', '').replace(' Marketplace', '')}
             </button>
           );
         })}

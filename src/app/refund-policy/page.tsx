@@ -4,7 +4,7 @@ import { ArrowLeft, Clock, CheckCircle2, Briefcase, RefreshCw, Mail } from 'luci
 export const metadata = {
   title: 'Refund Policy',
   description:
-    'Refund and Cancellation Policy for ADK Software Solutions licenses, SmartPOS subscriptions, and custom software milestones.',
+    'Refund and Cancellation Policy for AK Software Solutions licenses, SmartPOS subscriptions, and custom software milestones.',
 };
 
 export default function RefundPolicyPage() {
@@ -31,10 +31,10 @@ export default function RefundPolicyPage() {
             Refund &amp; Cancellation Policy
           </h1>
           <p className="text-lg text-slate-600 leading-relaxed mb-4">
-            This Refund &amp; Cancellation Policy outlines when <strong className="text-slate-900">ADK Software Solutions</strong> issues refunds or cancellations for software licenses, subscriptions, and custom software milestones.
+            This Refund &amp; Cancellation Policy outlines when <strong className="text-slate-900">AK Software Solutions</strong> issues refunds or cancellations for software licenses, subscriptions, and custom software milestones.
           </p>
           <p className="text-xs font-medium text-slate-500">
-            Entity: ADK Software Solutions &bull; Effective Date: {lastUpdated} &bull; URL: https://adksoftwares.com/refund-policy
+            Entity: AK Software Solutions &bull; Effective Date: {lastUpdated} &bull; URL: https://adksoftwares.com/refund-policy
           </p>
         </div>
 
@@ -105,7 +105,7 @@ export default function RefundPolicyPage() {
             </p>
             <div className="p-6 rounded-2xl bg-slate-50 border border-slate-200 flex flex-col sm:flex-row justify-between gap-4">
               <div>
-                <p className="font-bold text-slate-900">ADK Software Solutions</p>
+                <p className="font-bold text-slate-900">AK Software Solutions</p>
                 <p className="text-xs text-slate-500">Kandy, Sri Lanka</p>
               </div>
               <div className="text-sm space-y-1">

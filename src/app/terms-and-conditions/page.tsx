@@ -4,7 +4,7 @@ import { ArrowLeft, FileText, Code2, Shield, CreditCard, Mail } from 'lucide-rea
 export const metadata = {
   title: 'Terms & Conditions',
   description:
-    'Terms and Conditions governing software licenses, POS systems, mobile apps, and custom engineering services at ADK Software Solutions.',
+    'Terms and Conditions governing software licenses, POS systems, mobile apps, and custom engineering services at AK Software Solutions.',
 };
 
 export default function TermsConditionsPage() {
@@ -31,10 +31,10 @@ export default function TermsConditionsPage() {
             Terms &amp; Conditions
           </h1>
           <p className="text-lg text-slate-600 leading-relaxed mb-4">
-            These Terms and Conditions govern your access to and use of websites, Point-of-Sale (POS) platforms, mobile applications, and custom software engineering services provided by <strong className="text-slate-900">ADK Software Solutions</strong>.
+            These Terms and Conditions govern your access to and use of websites, Point-of-Sale (POS) platforms, mobile applications, and custom software engineering services provided by <strong className="text-slate-900">AK Software Solutions</strong>.
           </p>
           <p className="text-xs font-medium text-slate-500">
-            Entity: ADK Software Solutions &bull; Effective Date: {lastUpdated} &bull; URL: https://adksoftwares.com/terms-and-conditions
+            Entity: AK Software Solutions &bull; Effective Date: {lastUpdated} &bull; URL: https://adksoftwares.com/terms-and-conditions
           </p>
         </div>
 
@@ -66,7 +66,7 @@ export default function TermsConditionsPage() {
               01. Acceptance of Terms
             </h2>
             <p>
-              By accessing <strong>https://adksoftwares.com</strong>, operating software developed by ADK Software Solutions, or settling an invoice through our Client Portal, you agree to be bound by these Terms &amp; Conditions.
+              By accessing <strong>https://adksoftwares.com</strong>, operating software developed by AK Software Solutions, or settling an invoice through our Client Portal, you agree to be bound by these Terms &amp; Conditions.
             </p>
           </section>
 
@@ -75,10 +75,10 @@ export default function TermsConditionsPage() {
               02. Software Licensing &amp; Intellectual Property
             </h2>
             <p className="mb-3">
-              <strong className="text-slate-900">Packaged Software Products:</strong> Products such as SmartPOS Lanka are licensed for internal business use on authorized terminals. Source code, UI design, and trademarks remain the intellectual property of ADK Software Solutions.
+              <strong className="text-slate-900">Packaged Software Products:</strong> Products such as SmartPOS Lanka are licensed for internal business use on authorized terminals. Source code, UI design, and trademarks remain the intellectual property of AK Software Solutions.
             </p>
             <p>
-              <strong className="text-slate-900">Custom Client Development:</strong> Upon full payment of agreed project milestones, intellectual property rights to bespoke custom deliverables transfer to the client, excluding reusable ADK base libraries and open-source components.
+              <strong className="text-slate-900">Custom Client Development:</strong> Upon full payment of agreed project milestones, intellectual property rights to bespoke custom deliverables transfer to the client, excluding reusable AK base libraries and open-source components.
             </p>
           </section>
 
@@ -113,7 +113,7 @@ export default function TermsConditionsPage() {
               05. Prohibited Uses &amp; Limitation of Liability
             </h2>
             <p className="mb-3">
-              Reverse-engineering compiled binaries, bypassing license checks, or redistributing software without written consent is prohibited. To the fullest extent permitted by law, ADK Software Solutions is not liable for indirect or consequential damages, and aggregate liability is capped at fees paid in the preceding three (3) months for the specific product or service.
+              Reverse-engineering compiled binaries, bypassing license checks, or redistributing software without written consent is prohibited. To the fullest extent permitted by law, AK Software Solutions is not liable for indirect or consequential damages, and aggregate liability is capped at fees paid in the preceding three (3) months for the specific product or service.
             </p>
           </section>
 
@@ -126,7 +126,7 @@ export default function TermsConditionsPage() {
             </p>
             <div className="p-6 rounded-2xl bg-slate-50 border border-slate-200 flex flex-col sm:flex-row justify-between gap-4">
               <div>
-                <p className="font-bold text-slate-900">ADK Software Solutions</p>
+                <p className="font-bold text-slate-900">AK Software Solutions</p>
                 <p className="text-xs text-slate-500">Kandy, Sri Lanka</p>
               </div>
               <div className="text-sm space-y-1">

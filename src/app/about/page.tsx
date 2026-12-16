@@ -3,7 +3,7 @@ import { Target, Lightbulb, Zap, Shield } from 'lucide-react';
 export const metadata = {
   title: 'About Company',
   description:
-    'About ADK Software Solutions and founder S. Arikarran — building practical software systems in Kandy, Sri Lanka.',
+    'About AK Software Solutions and founder S. Arikarran — building practical software systems in Kandy, Sri Lanka.',
 };
 
 const principles = [
@@ -35,7 +35,7 @@ export default function AboutPage() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-3xl mb-16">
           <p className="text-xs font-semibold uppercase tracking-wider text-blue-600 mb-2">
-            About ADK Software Solutions
+            About AK Software Solutions
           </p>
           <h1
             className="text-4xl sm:text-5xl font-bold text-slate-900 tracking-tight mb-5"
@@ -44,7 +44,7 @@ export default function AboutPage() {
             Built around solving real problems with practical software.
           </h1>
           <p className="text-lg text-slate-600 leading-relaxed border-l-4 border-blue-600 pl-5">
-            ADK Software Solutions designs and develops business management systems, mobile applications, and digital tools for organizations that need technology that works reliably every day.
+            AK Software Solutions designs and develops business management systems, mobile applications, and digital tools for organizations that need technology that works reliably every day.
           </p>
         </div>
 
@@ -57,7 +57,7 @@ export default function AboutPage() {
               Our Story
             </h2>
             <p>
-              ADK Software Solutions is a software engineering company based in Kandy, Sri Lanka, focused on building practical, high-performance digital tools for businesses and growing organizations. We specialize in SmartPOS retail systems, native Android applications, full-stack web platforms, and custom workflow automation.
+              AK Software Solutions is a software engineering company based in Kandy, Sri Lanka, focused on building practical, high-performance digital tools for businesses and growing organizations. We specialize in SmartPOS retail systems, native Android applications, full-stack web platforms, and custom workflow automation.
             </p>
             <p>
               From multi-shop inventory and thermal billing terminals to clinic queue orchestration, transport ticketing, and trilingual education platforms, our focus remains consistent: software should simplify daily staff operations and deliver verifiable business value.
@@ -66,7 +66,7 @@ export default function AboutPage() {
             <div className="flex items-center gap-4 p-5 rounded-2xl bg-slate-50 border border-slate-200 mt-6">
               <img
                 src="/logo.png?v=3"
-                alt="ADK Software Solutions Emblem"
+                alt="AK Software Solutions Emblem"
                 className="w-12 h-12 object-contain shrink-0"
               />
               <div>
@@ -74,7 +74,7 @@ export default function AboutPage() {
                   className="font-bold text-slate-900 text-base"
                   style={{ fontFamily: 'var(--font-display)' }}
                 >
-                  ADK Software Solutions
+                  AK Software Solutions
                 </h3>
                 <p className="text-xs font-semibold uppercase tracking-wider text-sky-600">
                   Kandy, Sri Lanka &bull; Global Delivery

@@ -345,7 +345,7 @@ export default function AdminDashboardPage() {
         <div className="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-xs">
           <div>
             <p className="text-xs font-semibold uppercase tracking-wider text-blue-600 mb-1">
-              ADK Operations Console
+              AK Operations Console
             </p>
             <h1
               className="text-2xl sm:text-3xl font-bold text-slate-900"

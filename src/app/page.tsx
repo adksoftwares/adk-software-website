@@ -35,7 +35,7 @@ export default function HomePage() {
               </h1>
 
               <p className="text-lg text-slate-600 leading-relaxed max-w-xl">
-                ADK Software Solutions designs and builds SmartPOS systems, native Android apps, multi-tenant web platforms, and custom business automation tailored around how organizations actually work.
+                AK Software Solutions designs and builds SmartPOS systems, native Android apps, multi-tenant web platforms, and custom business automation tailored around how organizations actually work.
               </p>
 
               <div className="flex flex-col sm:flex-row gap-3 pt-2">
@@ -156,7 +156,7 @@ export default function HomePage() {
                 Built, tested, and running across industries.
               </h2>
               <p className="text-slate-600 text-base">
-                Real screenshots from systems developed by ADK Software Solutions across retail POS, healthcare queues, intercity transport, marketplaces, AI photography, and education.
+                Real screenshots from systems developed by AK Software Solutions across retail POS, healthcare queues, intercity transport, marketplaces, AI photography, and education.
               </p>
             </div>
             <Link

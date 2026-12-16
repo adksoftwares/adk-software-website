@@ -4,7 +4,7 @@ import { ArrowLeft, Shield, HardDrive, Camera, Trash2, Lock, Server, Mail } from
 export const metadata = {
   title: 'Privacy Policy',
   description:
-    'Privacy Policy explaining how ADK Software Solutions collects, protects, and uses data across our POS systems, mobile apps, and web platforms.',
+    'Privacy Policy explaining how AK Software Solutions collects, protects, and uses data across our POS systems, mobile apps, and web platforms.',
 };
 
 export default function PrivacyPolicyPage() {
@@ -31,10 +31,10 @@ export default function PrivacyPolicyPage() {
             Privacy Policy
           </h1>
           <p className="text-lg text-slate-600 leading-relaxed mb-4">
-            This Privacy Policy explains how <strong className="text-slate-900">ADK Software Solutions</strong> collects, protects, uses, and respects data across our web platforms, Point-of-Sale (POS) software, and native Android applications.
+            This Privacy Policy explains how <strong className="text-slate-900">AK Software Solutions</strong> collects, protects, uses, and respects data across our web platforms, Point-of-Sale (POS) software, and native Android applications.
           </p>
           <p className="text-xs font-medium text-slate-500">
-            Entity: ADK Software Solutions &bull; Effective Date: {lastUpdated} &bull; URL: https://adksoftwares.com/privacy-policy
+            Entity: AK Software Solutions &bull; Effective Date: {lastUpdated} &bull; URL: https://adksoftwares.com/privacy-policy
           </p>
         </div>
 
@@ -66,7 +66,7 @@ export default function PrivacyPolicyPage() {
               01. Scope &amp; Applications Covered
             </h2>
             <p className="mb-3">
-              This Privacy Policy applies to all websites, software suites, and mobile apps published by ADK Software Solutions, including SmartPOS Lanka, Nila Cafe POS, QueueFlow Clinic OS, LankaBus Express, and our Client Portal.
+              This Privacy Policy applies to all websites, software suites, and mobile apps published by AK Software Solutions, including SmartPOS Lanka, Nila Cafe POS, QueueFlow Clinic OS, LankaBus Express, and our Client Portal.
             </p>
           </section>
 
@@ -125,7 +125,7 @@ export default function PrivacyPolicyPage() {
             </p>
             <div className="p-6 rounded-2xl bg-slate-50 border border-slate-200 flex flex-col sm:flex-row justify-between gap-4">
               <div>
-                <p className="font-bold text-slate-900">ADK Software Solutions</p>
+                <p className="font-bold text-slate-900">AK Software Solutions</p>
                 <p className="text-xs text-slate-500">Kandy, Sri Lanka</p>
               </div>
               <div className="text-sm space-y-1">

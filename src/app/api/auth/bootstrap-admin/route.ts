@@ -75,7 +75,7 @@ export async function POST(req: Request) {
         email,
         passwordHash,
         role: 'admin',
-        companyName: 'ADK Software Solutions',
+        companyName: 'AK Software Solutions',
       })
       .returning({
         id: users.id,

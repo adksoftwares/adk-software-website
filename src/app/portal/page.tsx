@@ -99,7 +99,7 @@ export default function ClientPortalPage() {
               className="text-2xl sm:text-3xl font-bold text-slate-900"
               style={{ fontFamily: 'var(--font-display)' }}
             >
-              ADK Client Portal
+              AK Client Portal
             </h1>
             <p className="text-sm text-slate-600 leading-relaxed">
               Sign in or create an account with your business email to access active invoices, pay securely via WebXPay, view SmartPOS licenses, and track project requests.

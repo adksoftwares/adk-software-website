@@ -3,7 +3,7 @@ import FaqAccordion from '@/components/FaqAccordion';
 
 export const metadata = {
   title: 'FAQ',
-  description: 'Answers to common questions about ADK Software Solutions services, SmartPOS Lanka, and payment integration.',
+  description: 'Answers to common questions about AK Software Solutions services, SmartPOS Lanka, and payment integration.',
 };
 
 export default function FaqPage() {

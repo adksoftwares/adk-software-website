@@ -11,7 +11,7 @@ export default function Footer() {
             <Link href="/" className="inline-flex items-center gap-3">
               <img
                 src="/logo.png?v=3"
-                alt="ADK Software Solutions Logo"
+                alt="AK Software Solutions Logo"
                 className="h-8 w-auto object-contain"
               />
               <div className="flex flex-col">
@@ -19,7 +19,7 @@ export default function Footer() {
                   className="font-bold text-slate-900 text-lg leading-none"
                   style={{ fontFamily: 'var(--font-display)' }}
                 >
-                  ADK
+                  AK
                 </span>
                 <span className="text-[10px] font-semibold tracking-[0.14em] uppercase text-sky-600 mt-0.5">
                   Software Solutions
@@ -137,7 +137,7 @@ export default function Footer() {
 
         {/* Bottom Legal Row */}
         <div className="pt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-slate-500 pr-0 sm:pr-16">
-          <p>&copy; {new Date().getFullYear()} ADK Software Solutions. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} AK Software Solutions. All rights reserved.</p>
           <div className="flex flex-wrap items-center gap-5">
             <Link href="/privacy-policy" className="hover:text-slate-900 transition-colors">
               Privacy Policy

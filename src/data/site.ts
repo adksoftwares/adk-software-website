@@ -14,7 +14,7 @@ export interface SoftwareProject {
 export const portfolioProjects: SoftwareProject[] = [
   {
     id: 'smartpos-lanka',
-    title: 'ADK SmartPOS Lanka',
+    title: 'AK SmartPOS Lanka',
     category: 'POS & Retail',
     tagline: 'Mobile-first retail POS, batch inventory & thermal billing',
     description:
@@ -275,7 +275,7 @@ export const techGroups = [
 
 export const faqsList = [
   {
-    question: 'What types of software does ADK Software Solutions build?',
+    question: 'What types of software does AK Software Solutions build?',
     answer:
       'We build SmartPOS retail and cafe billing systems, native Android applications, multi-tenant web SaaS platforms, booking portals, and custom business automation software.',
   },
@@ -292,7 +292,7 @@ export const faqsList = [
   {
     question: 'How do clients pay project milestones or software invoices?',
     answer:
-      'Clients can sign in to the ADK Client Portal (/portal) or open an issued invoice link (/pay/INV-...) to review deliverables and pay securely via WebXPay.',
+      'Clients can sign in to the AK Client Portal (/portal) or open an issued invoice link (/pay/INV-...) to review deliverables and pay securely via WebXPay.',
   },
   {
     question: 'Do you build both custom software and ready-to-deploy products?',

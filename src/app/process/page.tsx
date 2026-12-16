@@ -4,7 +4,7 @@ import { processSteps } from '@/data/site';
 
 export const metadata = {
   title: 'Engineering Process',
-  description: 'How ADK Software Solutions discovers requirements, architects databases, builds software, and supports production systems.',
+  description: 'How AK Software Solutions discovers requirements, architects databases, builds software, and supports production systems.',
 };
 
 export default function ProcessPage() {
