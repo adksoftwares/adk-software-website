@@ -3,7 +3,7 @@ import { Target, Lightbulb, Zap, Shield } from 'lucide-react';
 export const metadata = {
   title: 'About Company',
   description:
-    'About AK Software Solutions and founder S. Arikarran — building practical software systems in Kandy, Sri Lanka.',
+    'About AK Software Solutions and founder Sriskandarajah Arikarran — building practical software systems in Kandy, Sri Lanka.',
 };
 
 const principles = [
@@ -95,12 +95,12 @@ export default function AboutPage() {
                 <div className="w-28 rounded-xl border border-slate-200 overflow-hidden bg-white shrink-0 shadow-xs">
                   <img
                     src="/founder-arikarran.jpg"
-                    alt="S. Arikarran"
+                    alt="Sriskandarajah Arikarran"
                     className="w-full h-auto block"
                   />
                 </div>
                 <div>
-                  <h3 className="text-lg font-bold text-slate-900">S. Arikarran</h3>
+                  <h3 className="text-lg font-bold text-slate-900">Sriskandarajah Arikarran</h3>
                   <p className="text-sm font-semibold text-blue-600 mb-2">
                     Founder &amp; Software Developer
                   </p>

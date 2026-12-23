@@ -26,7 +26,7 @@ async function main() {
 
   const passwordHash = await hashPassword(password);
   await db.insert(users).values({
-    name: 'S. Arikarran',
+    name: 'Sriskandarajah Arikarran',
     email,
     passwordHash,
     role: 'admin',

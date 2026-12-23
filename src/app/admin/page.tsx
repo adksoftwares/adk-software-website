@@ -74,7 +74,7 @@ export default function AdminDashboardPage() {
   const [copiedInv, setCopiedInv] = useState('');
 
   const [setupForm, setSetupForm] = useState({
-    name: 'S. Arikarran',
+    name: 'Sriskandarajah Arikarran',
     email: 'contact@adksoftwares.com',
     password: '',
     setupToken: '',
@@ -260,7 +260,7 @@ export default function AdminDashboardPage() {
               hasToken ? (
                 <form onSubmit={handleBootstrap} className="space-y-4">
                   <p className="text-xs text-slate-600">
-                    No administrator exists yet. Enter your <code className="bg-slate-100 px-1">ADMIN_SETUP_TOKEN</code> to create the primary admin account.
+                    Administrator initialization required. Enter your setup verification key to create the primary admin account.
                   </p>
                   <input
                     type="text"
@@ -290,7 +290,7 @@ export default function AdminDashboardPage() {
                   <input
                     type="password"
                     required
-                    placeholder="ADMIN_SETUP_TOKEN"
+                    placeholder="Setup verification key"
                     value={setupForm.setupToken}
                     onChange={(e) => setSetupForm({ ...setupForm, setupToken: e.target.value })}
                     className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm"
@@ -305,11 +305,7 @@ export default function AdminDashboardPage() {
               ) : (
                 <div className="space-y-3 text-sm text-slate-600">
                   <p>
-                    No administrator account has been seeded yet. To initialize one securely, run{' '}
-                    <code className="bg-slate-100 px-1.5 py-0.5 rounded text-xs">
-                      ADMIN_SEED_PASSWORD=... npm run db:seed
-                    </code>{' '}
-                    or set <code className="bg-slate-100 px-1.5 py-0.5 rounded text-xs">ADMIN_SETUP_TOKEN</code> in your Vercel environment variables.
+                    Administrator access is not configured yet for this workspace. Please sign in with an existing administrator account or contact support.
                   </p>
                   <Link
                     href="/login"
