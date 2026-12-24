@@ -31,7 +31,7 @@ async function main() {
     passwordHash,
     role: 'admin',
     companyName: 'AK Software Solutions',
-    phone: '+94 72 344 0137',
+    phone: '+94 75 756 1740',
   });
 
   console.log(`Created initial admin user: ${email}`);

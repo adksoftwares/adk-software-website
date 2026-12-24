@@ -109,12 +109,12 @@ export default function ContactPage() {
                 <div>
                   <p className="text-xs font-medium text-slate-500">WhatsApp / Phone</p>
                   <a
-                    href="https://wa.me/94723440137"
+                    href="https://wa.me/94757561740"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-sm font-semibold text-slate-900 hover:text-emerald-700"
                   >
-                    +94 72 344 0137
+                    +94 75 756 1740
                   </a>
                 </div>
               </div>
@@ -125,7 +125,7 @@ export default function ContactPage() {
                 </div>
                 <div>
                   <p className="text-xs font-medium text-slate-500">Location</p>
-                  <p className="text-sm font-semibold text-slate-900">Kandy, Sri Lanka</p>
+                  <p className="text-sm font-semibold text-slate-900">Batticaloa, Sri Lanka</p>
                 </div>
               </div>
 

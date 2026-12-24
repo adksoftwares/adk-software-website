@@ -32,7 +32,7 @@ export default function Footer() {
             <div className="space-y-2 pt-1 text-sm">
               <div className="flex items-center gap-2 text-slate-600">
                 <MapPin size={15} className="text-blue-600 shrink-0" />
-                <span>Kandy, Sri Lanka</span>
+                <span>Batticaloa, Sri Lanka</span>
               </div>
               <div className="flex items-center gap-2">
                 <Mail size={15} className="text-blue-600 shrink-0" />
@@ -46,10 +46,10 @@ export default function Footer() {
               <div className="flex items-center gap-2">
                 <Phone size={15} className="text-blue-600 shrink-0" />
                 <a
-                  href="tel:+94723440137"
+                  href="tel:+94757561740"
                   className="text-slate-700 hover:text-blue-600 transition-colors"
                 >
-                  +94 72 344 0137
+                  +94 75 756 1740
                 </a>
               </div>
             </div>

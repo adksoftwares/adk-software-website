@@ -3,7 +3,7 @@ import { Target, Lightbulb, Zap, Shield } from 'lucide-react';
 export const metadata = {
   title: 'About Company',
   description:
-    'About AK Software Solutions and founder Sriskandarajah Arikarran — building practical software systems in Kandy, Sri Lanka.',
+    'About AK Software Solutions and founder Sriskandarajah Arikarran — building practical software systems in Batticaloa, Sri Lanka.',
 };
 
 const principles = [
@@ -57,7 +57,7 @@ export default function AboutPage() {
               Our Story
             </h2>
             <p>
-              AK Software Solutions is a software engineering company based in Kandy, Sri Lanka, focused on building practical, high-performance digital tools for businesses and growing organizations. We specialize in SmartPOS retail systems, native Android applications, full-stack web platforms, and custom workflow automation.
+              AK Software Solutions is a software engineering company based in Batticaloa, Sri Lanka, focused on building practical, high-performance digital tools for businesses and growing organizations. We specialize in SmartPOS retail systems, native Android applications, full-stack web platforms, and custom workflow automation.
             </p>
             <p>
               From multi-shop inventory and thermal billing terminals to clinic queue orchestration, transport ticketing, and trilingual education platforms, our focus remains consistent: software should simplify daily staff operations and deliver verifiable business value.
@@ -77,7 +77,7 @@ export default function AboutPage() {
                   AK Software Solutions
                 </h3>
                 <p className="text-xs font-semibold uppercase tracking-wider text-sky-600">
-                  Kandy, Sri Lanka &bull; Global Delivery
+                  Batticaloa, Sri Lanka &bull; Global Delivery
                 </p>
               </div>
             </div>

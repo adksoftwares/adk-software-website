@@ -126,13 +126,13 @@ export default function PrivacyPolicyPage() {
             <div className="p-6 rounded-2xl bg-slate-50 border border-slate-200 flex flex-col sm:flex-row justify-between gap-4">
               <div>
                 <p className="font-bold text-slate-900">AK Software Solutions</p>
-                <p className="text-xs text-slate-500">Kandy, Sri Lanka</p>
+                <p className="text-xs text-slate-500">Batticaloa, Sri Lanka</p>
               </div>
               <div className="text-sm space-y-1">
                 <a href="mailto:contact@adksoftwares.com" className="inline-flex items-center gap-1.5 text-blue-600 font-semibold">
                   <Mail size={14} /> contact@adksoftwares.com
                 </a>
-                <p className="text-xs text-slate-500">Phone: +94 72 344 0137</p>
+                <p className="text-xs text-slate-500">Phone: +94 75 756 1740</p>
               </div>
             </div>
           </section>

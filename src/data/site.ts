@@ -302,6 +302,6 @@ export const faqsList = [
   {
     question: 'How can I start a project or request a 7-day SmartPOS trial?',
     answer:
-      'Submit your requirements through our Contact page or reach us directly on WhatsApp (+94 72 344 0137) or Calendly to schedule a technical discussion.',
+      'Submit your requirements through our Contact page or reach us directly on WhatsApp (+94 75 756 1740) or Calendly to schedule a technical discussion.',
   },
 ];

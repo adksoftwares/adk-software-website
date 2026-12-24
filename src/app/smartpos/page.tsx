@@ -58,7 +58,7 @@ export default function SmartPOSPage() {
             </p>
             <div className="flex flex-wrap gap-3">
               <a
-                href="https://wa.me/94723440137"
+                href="https://wa.me/94757561740"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold shadow-sm transition-colors"

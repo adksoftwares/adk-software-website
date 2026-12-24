@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     template: '%s | AK Software Solutions',
   },
   description:
-    'AK Software Solutions designs and engineers SmartPOS retail systems, native Android applications, full-stack web platforms, and custom workflow automation from Kandy, Sri Lanka.',
+    'AK Software Solutions designs and engineers SmartPOS retail systems, native Android applications, full-stack web platforms, and custom workflow automation from Batticaloa, Sri Lanka.',
   icons: {
     icon: '/logo.png?v=3',
     shortcut: '/favicon-32x32.png',

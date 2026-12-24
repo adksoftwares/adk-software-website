@@ -253,7 +253,7 @@ export default function HomePage() {
                     <ArrowRight size={15} />
                   </Link>
                   <a
-                    href="https://wa.me/94723440137"
+                    href="https://wa.me/94757561740"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-white hover:bg-slate-100 border border-slate-300 text-slate-800 text-sm font-semibold transition-colors"
